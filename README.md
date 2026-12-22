@@ -1,4 +1,4 @@
-# Folha de Ponto – Academia Promoov
+# Folha de Ponto – Academia (exemplo)
 
 Este projeto é uma aplicação web em HTML/CSS/JavaScript que simula uma folha de ponto eletrônica para uma academia. A interface permite registrar a entrada e saída de colaboradores, definir feriados, gerar relatórios em PDF e exportar/importar os dados em formato JSON. Toda a lógica é executada no navegador, utilizando o localStorage para persistir dados enquanto a aba estiver aberta.
 
