@@ -66,14 +66,14 @@ namespace FolhaDePonto
         {
             var employees = new Dictionary<string, Employee>
             {
-                ["Jhaspion"] = new Employee { Name = "Jhaspion", Role = "Fixo", DailyHours = 8.5, WeekendHours = 7, AlternateWeekends = true, SaturdayPattern = "odd", HasTwoShifts = true },
-                ["Mayane"] = new Employee { Name = "Mayane", Role = "Fixo", DailyHours = 8.5, WeekendHours = 7, AlternateWeekends = true, SaturdayPattern = "even", HasTwoShifts = true },
-                ["Dayane"] = new Employee { Name = "Dayane", Role = "Flexível", DailyHours = 8, WeekendHours = 4, AlternateWeekends = false, HasTwoShifts = true },
-                ["Leonardo"] = new Employee { Name = "Leonardo", Role = "Professor", DailyHours = 6, WeekendHours = 6, AlternateWeekends = false, HasTwoShifts = true },
-                ["Rafael"] = new Employee { Name = "Rafael", Role = "Professor", DailyHours = 3, WeekendHours = 3, AlternateWeekends = false },
-                ["Matheus"] = new Employee { Name = "Matheus", Role = "Professor", DailyHours = 2, WeekendHours = 0, AlternateWeekends = false },
-                ["Luiz"] = new Employee { Name = "Luiz", Role = "Professor", DailyHours = 3, WeekendHours = 3, AlternateWeekends = false },
-                ["Dediana"] = new Employee { Name = "Dediana", Role = "Professor", DailyHours = 3, WeekendHours = 3, AlternateWeekends = false }
+                ["Colaborador 01"] = new Employee { Name = "Colaborador 01", Role = "Fixo", DailyHours = 8.5, WeekendHours = 7, AlternateWeekends = true, SaturdayPattern = "odd", HasTwoShifts = true },
+                ["Colaborador 02"] = new Employee { Name = "Colaborador 02", Role = "Fixo", DailyHours = 8.5, WeekendHours = 7, AlternateWeekends = true, SaturdayPattern = "even", HasTwoShifts = true },
+                ["Colaborador 03"] = new Employee { Name = "Colaborador 03", Role = "Flexível", DailyHours = 8, WeekendHours = 4, AlternateWeekends = false, HasTwoShifts = true },
+                ["Colaborador 04"] = new Employee { Name = "Colaborador 04", Role = "Professor", DailyHours = 6, WeekendHours = 6, AlternateWeekends = false, HasTwoShifts = true },
+                ["Colaborador 05"] = new Employee { Name = "Colaborador 05", Role = "Professor", DailyHours = 3, WeekendHours = 3, AlternateWeekends = false },
+                ["Colaborador 06"] = new Employee { Name = "Colaborador 06", Role = "Professor", DailyHours = 2, WeekendHours = 0, AlternateWeekends = false },
+                ["Colaborador 07"] = new Employee { Name = "Colaborador 07", Role = "Professor", DailyHours = 3, WeekendHours = 3, AlternateWeekends = false },
+                ["Colaborador 08"] = new Employee { Name = "Colaborador 08", Role = "Professor", DailyHours = 3, WeekendHours = 3, AlternateWeekends = false }
             };
 
             var timesheet = new Timesheet();
